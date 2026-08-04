@@ -1,0 +1,1 @@
+# Portfolio-qa-testes-manuais
