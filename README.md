@@ -1,4 +1,5 @@
-# Portfolio-qa-testes-manuais
+# Portfolio
+Testes Manuais
 
 Meu nome é Patrícia Andreoli e sou uma publicitária em transição de carreira para QA.
 
