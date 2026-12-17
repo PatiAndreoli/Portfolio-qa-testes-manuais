@@ -1,31 +1,58 @@
-# Portfolio | Testes Manuais
 
-Meu nome é Patrícia Andreoli e sou uma publicitária em transição de carreira para QA.
+# Portfólio | QA e Testes Manuais
 
-Neste repositório compartilho alguns projetos de testes manuais realizados para demonstrar meus conhecimentos em:
+Olá! Meu nome é Patrícia Andreoli.
 
-- Planejamento de testes
-- Escrita de Casos de Teste
-- Testes Funcionais
-- Testes Exploratórios
-- Documentação de Bugs
-- Evidências
-- Relatórios de Execução
+Sou profissional de publicidade em transição de carreira para a área de Qualidade de Software (QA), com formação em Análise e Desenvolvimento de Sistemas.
 
-## Ferramentas
+Este repositório reúne meus estudos e projetos práticos de testes de software, com foco em testes manuais e documentação de qualidade.
 
-- Git
-- GitHub
+## 🎯 Objetivo
+
+Demonstrar meus conhecimentos e minha evolução na área de QA por meio de projetos práticos.
+
+## 🧪 Projeto 01 — Testes Manuais: Sistema de Login
+
+Aplicação testada: The Internet
+
+Funcionalidade: Autenticação de usuários.
+
+Atividades realizadas:
+
+- Planejamento de testes.
+- Elaboração de casos de teste.
+- Testes funcionais.
+- Testes negativos.
+- Testes de autenticação.
+- Validação de logout.
+- Registro de evidências.
+- Relatório de execução.
+
+### Documentação do projeto
+
+- [Plano de Testes](01-plano-de-testes/README.md)
+- [Casos de Teste](02-casos-de-teste/login.md)
+- [Relatório de Testes](03-relatorio-de-testes/README.md)
+- [Evidências](04-evidencias/README.md)
+
+## 🛠️ Conhecimentos e Ferramentas
+
+- Testes manuais
+- Testes funcionais
+- Testes exploratórios
+- Casos de teste
+- Reporte de bugs
+- Git e GitHub
 - Jira
 - Trello
-- Excel
+- HTML e CSS
+- SQL
 
+## 📚 Em desenvolvimento
 
-## Técnicas utilizadas
+Este portfólio está em constante evolução e será atualizado com novos projetos, estudos e práticas de QA.
 
-- Caixa Preta
-- Partição de Equivalência
-- Valor Limite
-- Testes Exploratórios
-- Testes de Regressão
-- Smoke Test
+## 📫 Contato
+
+LinkedIn: https://www.linkedin.com/in/patricia-brenzinger-andreoli/
+GitHub: https://github.com/PatiAndreoli
