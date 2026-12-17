@@ -87,9 +87,17 @@ Validar o funcionamento da autenticação de usuários na aplicação The Intern
 2. Deixar o campo de senha vazio.
 3. Clicar em Login.
 
-**Resultado esperado:** O sistema não deve autenticar o usuário.
 
-**Status:** Não executado.
+**Resultado esperado:** O sistema deve impedir o acesso e manter o usuário fora da área segura.
+
+**Resultado obtido:** O sistema impediu o acesso, permaneceu na página de login e apresentou a mensagem "Seu nome de usuário é inválido!".
+
+**Observação:** A aplicação não apresentou uma mensagem específica de preenchimento obrigatório.
+
+**Status:** PASSOU.
+
+**Evidência:** CT004-campos-vazios.png
+
 
 ---
 
