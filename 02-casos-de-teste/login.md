@@ -111,11 +111,27 @@ Validar o funcionamento da autenticação de usuários na aplicação The Intern
 1. Acessar a página autenticada.
 2. Clicar em Logout.
 
-**Resultado esperado:** O sistema deve encerrar a sessão e retornar à página de login.
 
-**Status:** Não executado.
+**Resultado esperado:** O sistema deve encerrar a sessão, redirecionar o usuário para a página de login e impedir o acesso à área segura sem autenticação.
+
+**Resultado obtido:** Após clicar em Sair, o sistema apresentou a mensagem "Você saiu da área segura!" e retornou à página de login.
+
+Ao utilizar o botão voltar do navegador, a página anterior foi exibida novamente. Após atualizar com F5, o sistema solicitou autenticação.
+
+Em uma verificação complementar, o acesso direto à rota /secure em uma janela anônima também foi bloqueado, apresentando a mensagem "You must login to view the secure area!".
+
+**Observação:** O navegador exibiu temporariamente uma página anterior pelo histórico de navegação. As verificações complementares demonstraram que o acesso à rota protegida exige autenticação.
+
+**Status:** PASSOU.
+
+**Evidências:**
+- CT005-area-segura.png
+- CT005-logout.png
+- CT005-validacao-f5.png
+- CT005-acesso-sem-sessao.png
+
 
 ## 4. Observações
 
-Os casos serão executados manualmente.
-Os resultados reais e as evidências serão adicionados após a execução dos testes.
+Os casos foram executados manualmente.
+
