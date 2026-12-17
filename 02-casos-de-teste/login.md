@@ -66,9 +66,15 @@ Validar o funcionamento da autenticação de usuários na aplicação The Intern
 2. Informar uma senha inválida.
 3. Clicar em Login.
 
+
 **Resultado esperado:** O sistema deve impedir o acesso e apresentar uma mensagem de erro.
 
-**Status:** Não executado.
+**Resultado obtido:** O sistema impediu o acesso, permaneceu na página de login e apresentou a mensagem "Sua senha é inválida!".
+
+**Status:** PASSOU.
+
+**Evidência:** CT003-senha-invalida.png
+
 
 ---
 
