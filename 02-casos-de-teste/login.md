@@ -27,8 +27,11 @@ Validar o funcionamento da autenticação de usuários na aplicação The Intern
 
 
 **Resultado esperado:** O sistema deve permitir o acesso e apresentar a página autenticada.
-**Resultado obtido:** O sistema permitiu o acesso, apresentou a página Área Segura e exibiu a identificação do usuário tomsmith.
+
+**Resultado obtido:** O sistema permitiu o acesso, apresentou a página Área Segura e exibiu a identificação do usuário.
+
 **Status:** PASSOU.
+
 **Evidência:** CT001-login-sucesso.png
 
 
@@ -43,9 +46,14 @@ Validar o funcionamento da autenticação de usuários na aplicação The Intern
 2. Informar uma senha válida.
 3. Clicar em Login.
 
+
 **Resultado esperado:** O sistema deve impedir o acesso e apresentar uma mensagem de erro.
 
-**Status:** Não executado.
+**Resultado obtido:** O sistema impediu o acesso, permaneceu na página de login e apresentou a mensagem "Seu nome de usuário é inválido!".
+
+**Status:** PASSOU.
+
+**Evidência:** CT002-usuario-invalido.png
 
 ---
 
