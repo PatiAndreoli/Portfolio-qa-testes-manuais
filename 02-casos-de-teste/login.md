@@ -127,7 +127,6 @@ Em uma verificação complementar, o acesso direto à rota /secure em uma janela
 **Evidências:**
 - CT005-area-segura.png
 - CT005-logout.png
-- CT005-validacao-f5.png
 - CT005-acesso-sem-sessao.png
 
 
