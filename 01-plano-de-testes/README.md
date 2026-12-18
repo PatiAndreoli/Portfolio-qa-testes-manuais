@@ -41,8 +41,8 @@ Verificar se o sistema apresenta o comportamento esperado para cada cenário, pe
 ## 7. Ambiente de testes
 
 - Aplicação web.
-- Navegador: a preencher.
-- Sistema operacional: a preencher.
+- Navegador: Google chrome.
+- Sistema operacional: Windows.
 
 ## 8. Resultado
 
