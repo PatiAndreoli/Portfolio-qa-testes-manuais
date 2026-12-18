@@ -11,29 +11,37 @@ Este repositório reúne meus estudos e projetos práticos de testes de software
 
 Demonstrar meus conhecimentos e minha evolução na área de QA por meio de projetos práticos.
 
-## 🧪 Projeto 01 — Testes Manuais: Sistema de Login
+## 📂 Projetos Desenvolvidos
 
-Aplicação testada: The Internet
+### 🧪 Projeto 01 — Sistema de Login
+Projeto de testes manuais funcionais para validação da autenticação de usuários.
 
-Funcionalidade: Autenticação de usuários.
-
-Atividades realizadas:
-
+**Atividades realizadas:**
 - Planejamento de testes.
 - Elaboração de casos de teste.
-- Testes funcionais.
-- Testes negativos.
 - Testes de autenticação.
+- Testes negativos.
 - Validação de logout.
 - Registro de evidências.
 - Relatório de execução.
 
-### Documentação do projeto
+📁 [Acessar Projeto 01 — Sistema de Login](01-sistema-de-login/README.md)
 
-- [Plano de Testes](01-sistema-de-login/01-plano-de-testes/README.md)
-- [Casos de Teste](01-sistema-de-login/02-casos-de-teste/login.md)
-- [Relatório de Testes](01-sistema-de-login/03-relatorio-de-testes/README.md)
-- [Evidências](01-sistema-de-login/04-evidencias/README.md)
+---
+
+### 📝 Projeto 02 — Formulário Web
+Projeto de testes manuais funcionais para validação de campos, preenchimento, regras de validação e envio de informações em um formulário web.
+
+**Atividades realizadas:**
+- Planejamento de testes.
+- Elaboração de casos de teste.
+- Validação de campos obrigatórios.
+- Testes de preenchimento.
+- Validação de regras e envio.
+- Registro de evidências.
+- Relatório de execução.
+
+📁 [Acessar Projeto 02 — Formulário Web](02-formulario-web/README.md)
 
 ## 🛠️ Conhecimentos e Ferramentas
 
